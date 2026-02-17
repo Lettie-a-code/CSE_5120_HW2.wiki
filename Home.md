@@ -67,18 +67,46 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
-## 🤔 What Are We Building?
+## 🤔 Team Structure & Roles
+The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2 (Groups 4-6).  To streamline collaboration and align with industry practice, all technical members will hold one of three primary engineering titles. Each title encompasses specialized sub-roles that define your core responsibilities.
+---
 
-In this tutorial, we will create a **chatbot** that intelligently answers questions by retrieving relevant information from a website. The chatbot combines **Large Language Models (LLMs)** and a **vector database** for accurate and context-aware responses.
+## ✨ Engineering Title Structure
+# Engineering Team Structure
 
 ---
 
-## ✨ Key Features of the Chatbot:
+## 🤖 AI Engineer (1–5 per team)
+**Focus:** Core algorithm implementation  
 
-- 🌐 **Web Content Retrieval**: Extracts and processes data from a website.  
-- 🧠 **Contextual Answering**: Matches user queries with the most relevant content using embeddings.  
-- 📊 **Transparent Sources**: Provides references for its answers, ensuring trustworthiness.  
-- ⚙️ **Automated Setup**: A single script sets up everything for you!
+### Sub-Roles
+- **NN Specialist** – Implements and tunes neural network architectures.  
+- **EA Specialist** – Develops evolutionary algorithms for optimization.  
+- **FS Specialist** – Builds fuzzy inference systems and rule bases.  
+- **Integration Lead** – Ensures all components work together and manages the main pipeline.
+
+---
+
+## 📊 Data Engineer (1–5 per team)
+**Focus:** Data, evaluation, and infrastructure  
+
+### Sub-Roles
+- **Data Analyst** – Performs EDA, feature engineering, and prepares clean data splits.  
+- **MLOps Engineer** – Manages JupyterHub environments, experiment reproducibility, and execution consistency.  
+- **Evaluation Specialist** – Designs metrics, conducts statistical comparisons, and validates results.  
+- **Systems Coordinator** – Maintains GitHub repository, CI/CD checks, and project automation.
+
+---
+
+## 🛠 Support Engineer (1–5 per team)
+**Focus:** Project support and augmentation  
+
+### Sub-Roles
+- **Research Assistant** – Assists with literature review, debugging, and prototyping.  
+- **Documentation Lead** – Maintains master notebooks and drafts the final report.  
+- **Visualization & Presentation Specialist** – Creates charts, diagrams, and presentation materials.  
+- **QA Tester** – Designs and executes incremental tests for each phase.
+
 
 ---
 
