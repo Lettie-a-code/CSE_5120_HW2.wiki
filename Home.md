@@ -1,4 +1,4 @@
-Welcome to the CSE_5140_Tea 2 wiki!
+Welcome to the CSE_5140_Team 2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 # 🧠 Enhancing Large Language Models (LLMs) Using Retrieval-Augmented Generation (RAG)
@@ -68,7 +68,10 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 
 
 ## 🤔 Team Structure & Roles
-The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2 (Groups 4-6).  To streamline collaboration and align with industry practice, all technical members will hold one of three primary engineering titles. Each title encompasses specialized sub-roles that define your core responsibilities.
+-The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2 (Groups 4-6).  
+- To streamline collaboration and align with industry practice, all technical members will hold one of three primary engineering titles. 
+- Each title encompasses specialized sub-roles that define your core responsibilities.
+
 ---
 
 ## ✨ Engineering Title Structure
