@@ -110,7 +110,9 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 - **Visualization & Presentation Specialist** – Creates charts, diagrams, and presentation materials.  
 - **QA Tester** – Designs and executes incremental tests for each phase.
 
-###**Note:** The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill‑set.
+###### **Note:**
+The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill-set.
+
 ---
 
 ## 📌 Project Manager (1 per team)
