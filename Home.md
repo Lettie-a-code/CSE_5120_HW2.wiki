@@ -1,4 +1,4 @@
-Welcome to the CSE_5120_HW2 wiki!
+Welcome to the CSE_5140_Tea 2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 # 🧠 Enhancing Large Language Models (LLMs) Using Retrieval-Augmented Generation (RAG)
