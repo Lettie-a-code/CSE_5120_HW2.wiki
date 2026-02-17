@@ -110,10 +110,24 @@ The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2
 
 ---
 
-## 🛠️ Prerequisites
+## 📌 Project Manager (1 per team)
 
-No need to install libraries or configure your environment manually! Everything is handled by the provided Docker container. Follow the 7-step instructions in the [GitHub Repository](https://github.com/DrAlzahrani/Open-Source-LLM-RAG-Enhancement) to set up and run the Docker container.
-The setup will also create a Jupyter Notebook that duplicates all the content in this guide but enables you to run code cell-by-cell without any typing or copying.
+### Responsibilities
+- Facilitates team communication  
+- Maintains master project timeline  
+- Serves as instructor point of contact  
+
+### Presentation & Demo Leadership
+- Delivers weekly progress updates  
+- Leads final presentation and live demo  
+- Coordinates presentation materials with Support Engineers  
+
+### Owns
+- Meeting schedules  
+- Progress tracking  
+- Weekly updates  
+- Final presentation and demo  
+- Performance evaluations  
 
 ---
 
