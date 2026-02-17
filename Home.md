@@ -75,7 +75,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 ---
 
 ## ✨ Engineering Title Structure
-# Engineering Team Structure
+# Team Structure
 
 ---
 
@@ -110,7 +110,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 - **Visualization & Presentation Specialist** – Creates charts, diagrams, and presentation materials.  
 - **QA Tester** – Designs and executes incremental tests for each phase.
 
-
+###**Note:** The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill‑set.
 ---
 
 ## 📌 Project Manager (1 per team)
@@ -140,64 +140,58 @@ The chatbot relies on:
 
 ---
 
-### 🐳 Running the Chatbot
+### 🐳 **4.0 Technologies & Infrastructure**
+# Required Technology Stack & Infrastructure
 
-To set up and run the chatbot:
-1. Open your terminal.  
-2. Execute the provided script:
-   ```bash
-   bash docker_image_setup.sh
+## 🛠 Development
+You are required to use the following stack (as covered in the prerequisites):
 
-
-<a id="2"></a>
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-## 📦 Step 2: Importing and Explaining Required Libraries
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-## 📚 Why Are Libraries Important?
-
-Python libraries provide ready-made tools to simplify complex tasks. This project uses several specialized libraries to:
-- Manage database operations.
-- Load, clean, and process web content.
-- Embed text into vectors for similarity matching.
-- Create chat prompts and interactions.
+- **Python**
+- **Jupyter Notebook**
 
 ---
 
-## 🔗 Required Libraries and Their Purpose
-
-Below is a list of the libraries used in this project, along with their purposes:
-
-| Library                                         | Purpose                                                                                   |
-|-------------------------------------------------|-------------------------------------------------------------------------------------------|
-| `os`                                            | Interface for file and directory operations.                                              |
-| `pymilvus`                                      | Connect to the **Milvus vector database** and perform database operations.                |
-| `langchain.chains.combine_documents`            | Combine multiple documents into a single context for chatbot interactions.                |
-| `langchain.schema.Document`                    | Represent text data along with its metadata.                                              |
-| `langchain_core.prompts.ChatPromptTemplate`     | Define chatbot prompts and interactions.                                                  |
-| `langchain_groq.chat_models.ChatGroq`           | Interface for interacting with **Groq’s language model**.                                 |
-| `langchain_milvus.Milvus`                       | Integrate the **Milvus vector database** with LangChain components.                       |
-| `langchain_community.document_loaders.RecursiveUrlLoader` | Recursively download content from a website.                                       |
-| `beautifulsoup4` (`BeautifulSoup`)              | Parse and extract meaningful text from HTML content.                                      |
-| `langchain_text_splitters.RecursiveCharacterTextSplitter` | Split large text into smaller chunks for processing.                                   |
-| `langchain_huggingface.HuggingFaceEmbeddings`   | Load pre-trained embedding models to convert text into numerical vectors.                 |
+## 🔄 Version Control & Collaboration
+- **GitHub** – A team repository supplied by the instructor
 
 ---
 
-## 📝 Code Snippet: Importing Libraries
+## 🔁 Reproducibility & Deployment
 
-Here’s how you import these libraries in the code:
+All project phases must be implemented and executed using:
+
+- **NRP JupyterHub**
+- **NRP Stack PyTorch2 environment**
+
+### To Ensure Fairness and Reproducibility
+
+- Final experiments, comparative runs, and all reported results **must be executed on NRP**.
+- All teams will use the same NRP compute configuration (**GPU, CPU, and RAM**) pre-selected and managed by the instructor.
+- Jupyter notebooks must execute **end-to-end without manual intervention** (no interactive tuning during final runs).
+- **Docker is not required and will not be used** for this project.
+
+---
+
+## 🚀 High-Performance Execution
+- **NRP.ai** (National Research Platform)
+
+---
+
+## 🤖 AI Assistance
+- **CSUSB ChatGPT Edu** (for coding help, research, writing, and brainstorming)
+
+Students may **not** request additional compute resources or alternative NRP images without explicit instructor approval.
+
+---
+
+# Infrastructure Rules
+
+- Each student has an individual **NRP.ai account** under the instructor’s namespace.
+- Final experiments and comparative runs **must be executed on NRP** to ensure a fair and consistent computational environment.
+- Local prototyping is permitted, but final results must come from NRP.
+- Use
 
 
-```python
-# Import all required libraries for the chatbot
-
-# Operating system interface for file/directory operations
-import os
-
-# Milvus database connection and utility functions
-from pymilvus import connections, utility
 
 # LangChain components
 from langchain.chains.combine_documents import create_stuff_documents_chain
