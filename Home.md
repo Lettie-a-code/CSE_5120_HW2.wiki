@@ -6,27 +6,27 @@ Welcome to the CSE_5120_HW2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
-## 🚀 **Introduction**
+## 🚀 **Project Overview & Objective**
 
-This tutorial focuses on two key concepts:  
+1.  Core hands-on project for CSE 5140 involving large-team collaboration.
 
-1. **Large Language Models (LLMs)**:  
-   These are advanced artificial intelligence (AI) systems capable of understanding and generating human-like text. Examples include ChatGPT, GPT-4, and other AI tools that can process vast amounts of language data.  
+2.  Design, implement, and rigorously compare Neural Networks, Evolutionary Algorithms, and Fuzzy Systems on a real-world dataset.
 
-2. **Retrieval-Augmented Generation (RAG)**:  
-   RAG is a method that improves the capabilities of LLMs by integrating a retrieval system. This means the model can "look up" relevant information in a database or document repository while generating responses, making its answers more accurate and contextually rich.
+3.  Focus on practical challenges, evaluating trade-offs (accuracy, cost, interpretability), culminating in a demo, report, and presentation.
 
 ---
 
-By combining these two powerful tools, we can create systems that are not only intelligent but also capable of reasoning with real-world data and context. 
+This hands-on team project for CSE 5140 involves designing, implementing, and comparing Neural Networks, Evolutionary Algorithms, and Fuzzy Systems using a real-world dataset. Students evaluate performance trade-offs, address practical challenges, and present their findings through a live demonstration, final report, and team presentation.
 
 ---
 
 ### Why Learn This?
 
-🔍 **Understand RAG**: Learn how retrieval improves the performance of LLMs.  
-⚙️ **Hands-On Practice**: Build a practical system step-by-step.  
-🎯 **Beginner Friendly**: No prior experience needed—we’ll explain everything along the way!
+🔍 **Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems enables performance comparison, understanding trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world problem-solving scenarios.
+
+⚙️ **Hands-On Practice**: Through team-based implementation, experimentation, performance evaluation, comparison of real world data sets.
+
+🎯 **Learning Opportunities**:Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems offers opportunities to develop advanced problem-solving skills, understand intelligent system design, and evaluate performance trade-offs in complex, real-world applications
 
 ---
 
@@ -41,18 +41,12 @@ By combining these two powerful tools, we can create systems that are not only i
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-### Table of Contents
+### Phases:
 
-1. [🧠 Step 1: Introduction and Prerequisites](#1)  
-2. [📦 Step 2: Importing and Explaining Required Libraries](#2)  
-3. [🔧 Step 3: Constants and Initial Setup](#3)  
-4. [🗄️ Step 4: Setting Up the Vector Database](#4)  
-5. [🔢 Step 5: Setting Up the Embedding Model](#5)  
-6. [🧹 Step 6: Cleaning and Processing Web Content](#6)  
-7. [✂️ Step 7: Splitting Text into Chunks](#7)  
-8. [💬 Step 8: Creating Chatbot Prompts](#8)  
-9. [🤖 Step 9: Initializing the Chatbot](#9)  
-10. [🏁 Step 10: Creating the Main Function](#10)  
+1. [🧠 Phase 1 – Neural Networks: Friday, Feb 27, 2026
+2. [📦 Phase 2 – Evolutionary Algorithms: Friday, Mar 27, 2026  
+3. [🔧 Phase 3 – Fuzzy Systems: Friday, Apr 24, 2026
+4. [🗄️Final Phase – Integrated Presentation: Friday, May 1, 2026 
 
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
