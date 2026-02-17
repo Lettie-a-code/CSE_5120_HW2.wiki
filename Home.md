@@ -131,13 +131,9 @@ The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2
 
 ---
 
-## 🔗 How It Works
-
+##  Role Assignment: 
+-Specific title and sub-role assignments for each student will be announced by the project manager, taking individual strengths and preferences into account where possible.
 The chatbot relies on:
-- **LLMs (Large Language Models)**: Generate natural, human-like responses.  
-- **Vector Database (Milvus)**: Stores and retrieves relevant information efficiently.  
-- **Embeddings**: Converts text into numerical vectors for similarity searches.  
-- **HTML Parsing**: Processes web pages to extract meaningful content.
 
 ---
 
