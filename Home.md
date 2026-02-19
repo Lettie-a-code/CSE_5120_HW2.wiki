@@ -136,20 +136,64 @@ The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based o
 
 ---
 
-##  Role Assignment: 
+####  Role Assignment: 
 -Specific title and sub-role assignments for each student will be announced by the project manager, taking individual strengths and preferences into account where possible.
 The chatbot relies on:
 
 ---
-
-### 🐳 **4.0 Technologies & Infrastructure**
 # Required Technology Stack & Infrastructure
 
-## 🛠 Development
-You are required to use the following stack (as covered in the prerequisites):
+You are required to use the following stack, as covered in the prerequisites:
 
+---
+
+## 🛠 Development
 - **Python**
 - **Jupyter Notebook**
+
+---
+
+## 🔄 Version Control & Collaboration
+- **GitHub** – Team repository supplied by the instructor
+
+---
+
+## 🔁 Reproducibility & Deployment
+
+All project phases must be implemented and executed using:
+
+- **NRP JupyterHub**
+- **NRP Stack PyTorch2 environment**
+
+### To Ensure Fairness and Reproducibility
+
+- Final experiments, comparative runs, and all reported results **must be executed on NRP**.
+- All teams will use the same NRP compute configuration (**GPU, CPU, and RAM**) pre-selected and managed by the instructor.
+- Jupyter notebooks must execute **end-to-end without manual intervention** (no interactive tuning during final runs).
+- **Docker is not required and will not be used** for this project.
+- Students may **not request additional compute resources or alternative NRP images** without explicit instructor approval.
+
+---
+
+## 🚀 High-Performance Execution
+- **NRP.ai** (National Research Platform)
+
+---
+
+## 🤖 AI Assistance
+- **CSUSB ChatGPT Edu** (for coding help, research, writing, and brainstorming)
+
+---
+
+# Infrastructure Rules
+
+- Each student has an individual **NRP.ai account** under the instructor’s namespace.
+- Final experiments and comparative runs **must be executed on NRP** to ensure a fair and consistent computational environment.
+- Local prototyping is permitted, but final results must come from NRP.
+- Use your team’s **GitHub repository** for all code, notebooks, and documentation.
+
+
+
 
 ---
 
@@ -158,7 +202,7 @@ You are required to use the following stack (as covered in the prerequisites):
 
 ---
 
-## 🔁 Reproducibility & Deployment
+## 🔁 Reproducibility & Deploy
 
 All project phases must be implemented and executed using:
 
