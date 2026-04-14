@@ -350,8 +350,8 @@ By the end of Phase 1, you should have:
 
 # 📑 Phase 2: Table of Contents
 
-1. [Step 1: Introduction to Fuzzy Logic](#Step-1-introduction-to-fuzzy log)
-   - [What Is Fuzzy Logic?](#11-what-is-fuzzy-logic-?)   
+1. [Step 1: Introduction to Fuzzy Logic](#Step-1-introduction-to-fuzzy-log)
+   - [What Is Fuzzy Logic?](#11-what-is-fuzzy-logic?)   
 2. [Step 2: Why use Fuzzy Logic](#Step-2-why-use-fuzzy-logic)
    - [Natural Selecti](#21-natural-selection)
    - [Population](#22-population)
@@ -398,12 +398,13 @@ By the end of Phase 1, you should have:
 </tr>
 </table>
 
-#Step-1-Introduction to Fuzzy Logic
+# Step-1-Introduction to Fuzzy Logic
 
 ## What Is Fuzzy Logic?
 
 -**Fuzzy logic** is a way of handling uncertainity by allowing values between 0 and 1 instead of just true/false
--Unlike **clasical logic (0 or 1), fuzzy logic works with **degrees of truth**
+
+-Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
 
 👉 Example: Temperature = 75°F
 -Cold = 0.1
@@ -412,12 +413,12 @@ By the end of Phase 1, you should have:
 
 ---
 
-# Step 2: Why use Fuzzy Logic
+# Step 2: Why use Fuzzy Logic?
 
 -Handles **uncertainity and vagueness**
 -More **human like reasoning**
 
-👉 ###Work well when:
+👉 ### Work well when:
 -Data is noisy
 -Rules are approximate
 -Exact models are hard
