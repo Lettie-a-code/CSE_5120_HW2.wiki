@@ -368,7 +368,7 @@ By the end of Phase 1, you should have:
 **Flow Chart**
 
 <p align="center">
-  <img src="https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/blob/main/docs/images/reference/evolAlgo_tableOfContents.png" style="max-width:100%; height:auto;">
+  <img src="https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/blob/main/docs/images/reference/FuzzyLogicImplementation.png" style="max-width:100%; height:auto;">
 </p> 
 
 </td>
