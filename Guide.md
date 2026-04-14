@@ -359,7 +359,7 @@ By the end of Phase 1, you should have:
 6. [Step 6: Rule Based System](#step-6-rule-based-systems)
 7. [Step 7: Defuzzification Methods](#step-7-defuzzification-methods) 
 8. [Step 8: Notebook Application](#step-8-notebook-application)
-9. [Step 9: Applications](#step-9-applications)
+9. [Step 9: Fuzzy Logic Applications](#step-9-applications)
 
 ---
 </td>
@@ -439,8 +439,28 @@ By the end of Phase 1, you should have:
 
 4. Defuzzification
 
-
-### Flowchart Of Neural Network Workflow 
-
+### Fuzzy System Architecture
 
 <img width="768" height="512" alt="ChatGPT Image Feb 26, 2026, 09_49_15 AM" src="https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/blob/main/docs/images/reference/FuzzyLogicArchitecture.png" />
+
+# Step 5: Membership Functions
+
+Common shapes:
+
+- Triangular
+- Trapezoidal
+- Gaussian
+
+# Step 6: Rule-Based System
+
+- IF (condition) THEN (output)
+- AND (Intersection)
+- OR (Union)
+- NOT (Negation)
+Multiple rules can activate at the same time, each contributing partially to the final decision.
+
+# Step 7: Defuzzification Methods
+
+# Step 8: Notebook Example
+
+# Step 9: Fuzzy Logic Applications
