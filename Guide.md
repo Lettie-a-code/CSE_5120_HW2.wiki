@@ -440,6 +440,7 @@ By the end of Phase 1, you should have:
 4. Defuzzification
 
 
-# 🧠 Phase 3: Fuzzy Systems Implementation Guide
+### Flowchart Of Neural Network Workflow 
 
-Coming soon!
+
+<img width="768" height="512" alt="ChatGPT Image Feb 26, 2026, 09_49_15 AM" src="https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/blob/main/docs/images/reference/FuzzyLogicArchitecture.png" />
