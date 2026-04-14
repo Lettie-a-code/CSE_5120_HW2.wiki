@@ -407,6 +407,7 @@ By the end of Phase 1, you should have:
 -Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
 
 👉 Example: Temperature = 75°F
+
 -Cold = 0.1
 -Warm = 0.7
 -Hot = 0.3
@@ -416,16 +417,15 @@ By the end of Phase 1, you should have:
 # Step 2: Why use Fuzzy Logic?
 
 -Handles **uncertainity and vagueness**
-
 -More **human like reasoning**
 
-👉 ### Work well when:
+👉  **Work well when:**
 
 -Data is noisy
 -Rules are approximate
 -Exact models are hard
 
-👉 ### Compare to EA:
+👉 **Compare to EA:**
 
 -EA = search/optimization
 -Fuzzy = reasoning/decision-making
