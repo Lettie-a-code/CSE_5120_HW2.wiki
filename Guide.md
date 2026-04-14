@@ -404,26 +404,26 @@ By the end of Phase 1, you should have:
 
 -**Fuzzy logic** is a way of handling uncertainity by allowing values between 0 and 1 instead of just true/false
 
--Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
+- Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
 
 👉 Example: Temperature = 75°F
 
--Cold = 0.1
--Warm = 0.7
--Hot = 0.3
+- Cold = 0.1
+- Warm = 0.7
+- Hot = 0.3
 
 ---
 
 # Step 2: Why use Fuzzy Logic?
 
--Handles **uncertainity and vagueness**
--More **human like reasoning**
+- Handles **uncertainity and vagueness**
+- More **human like reasoning**
 
 👉  **Work well when:**
 
--Data is noisy
--Rules are approximate
--Exact models are hard
+- Data is noisy
+- Rules are approximate
+- Exact models are hard
 
 👉 **Compare to EA:**
 
