@@ -406,7 +406,7 @@ By the end of Phase 1, you should have:
 
 - Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
 
-👉 Example: Temperature = 75°F
+## Example: Temperature = 75°F
 
 - Cold = 0.1
 - Warm = 0.7
@@ -419,7 +419,7 @@ By the end of Phase 1, you should have:
 - Handles **uncertainity and vagueness**
 - More **human like reasoning**
 
-👉  **Work well when:**
+## **Work well when:**
 
 - Data is noisy
 - Rules are approximate
@@ -429,6 +429,27 @@ By the end of Phase 1, you should have:
 
 - EA = search/optimization
 - Fuzzy = reasoning/decision-making
+
+# Step 3: Core Concepts
+
+- **Fuzzy Set**
+
+A set where elements have degrees of membership
+
+- **Membership Function**
+
+Defines how much something belongs (0-1)
+
+- **Linguistic Variables**
+
+Works like **low**, **medium**, **high**
+
+- **Rules (IF-THEN)**
+
+Example: If temperature is hot THEN fan speed is high
+
+---
+
 
 # 🧠 Phase 3: Fuzzy Systems Implementation Guide
 
