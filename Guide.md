@@ -350,11 +350,10 @@ By the end of Phase 1, you should have:
 
 # 📑 Phase 2: Table of Contents
 
-1. [Step 1: Introduction to Evolutionary Algorithms](#Step-1-introduction-to-evolutionary-algorithms)
-   - [What Is an Algorithm?](#11-what-is-an-algorithm-?)
-   - [What Is an Evolutionary Algorithm (EA)?](#12-what-is-an-evolutionary-algorithm-EA-?)
-2. [Step 2: Biological Foundations](#Step-2-biological-foundations)
-   - [Natural Selection](#21-natural-selection)
+1. [Step 1: Introduction to Fuzzy Logic](#Step-1-introduction-to-fuzzy log)
+   - [What Is Fuzzy Logic?](#11-what-is-fuzzy-logic-?)   
+2. [Step 2: Why use Fuzzy Logic](#Step-2-why-use-fuzzy-logic)
+   - [Natural Selecti](#21-natural-selection)
    - [Population](#22-population)
    - [Chromosome and Genes](#23-chromosome-and-genes)
    - [Mutation](#24-mutation)
@@ -399,49 +398,30 @@ By the end of Phase 1, you should have:
 </tr>
 </table>
 
-# Step-1-introduction-to-evolutionary-algorithms
+# Step-1-Introduction to Fuzzy Logic
 
-## what-is-an-algorithm-?
+## What Is Fuzzy Logic?
+-**Fuzzy logic** is a way of handling uncertainity by allowing values between 0 and 1 instead of just true/false
+-Unlike **clasical logic (0 or 1), fuzzy logic works with **degrees of truth**
+👉 Example: Temperature = 75°F
+-Cold = 0.1
+-Warm = 0.7
+-Hot = 0.3
+---
 
-👉 An **algorithm** is a step-by-step process a computer follows to solve a problem or make a decision.
+#Step 2: Why use Fuzzy Logic
 
-## what-is-an-evolutionary-algorithm-EA-?
+-Handles **uncertainity and vagueness**
+-More **human like reasoning**
 
-👉 An **evolutionary algorithm** is a way for a computer to solve problems by copying how living things evolve over time.
+👉###Work well when:
+-Data is noisy
+-Rules are approximate
+-Exact models are hard
 
-----
-
-# Step-2-biological-foundations
-
-<table style="width: 100%;">
-<tr>
-<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
-
-### Biological Evolutionary Concepts
-
-👉 **Natural Selection:** The process of choosing the best solutions.
-
-👉 **Population:** A group of possible solutions to a problem.
-
-👉 **Chromosome** and **Genes:** The way a solution is represented.
-
-- Chromosome = a complete solution 
-
-- Genes = parts of that solution
-
-👉 **Mutation:** Small random changes made to a solution.
-
-👉 **Crossover** Combining parts of two good solutions to create a new one.
-</td>
-<td style="text-align: center; width: 50%; font-size: 18px;">
-
-
-<img src="https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/blob/main/docs/images/reference/evoAlgo_bioFoundation.png" alt="Biological  implementation steps" width="400">
-
-</td>
-</tr>
-</table>
-
+👉###Compare to EA:
+-EA = search/optimization
+-Fuzzy= reasoning/decision-making
 # Step-3-types-of-evolutionary-algorithms
 
 <table style="width: 100%;">
