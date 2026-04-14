@@ -416,14 +416,17 @@ By the end of Phase 1, you should have:
 # Step 2: Why use Fuzzy Logic?
 
 -Handles **uncertainity and vagueness**
+
 -More **human like reasoning**
 
 👉 ### Work well when:
+
 -Data is noisy
 -Rules are approximate
 -Exact models are hard
 
-👉 ###Compare to EA:
+👉 ### Compare to EA:
+
 -EA = search/optimization
 -Fuzzy = reasoning/decision-making
 
