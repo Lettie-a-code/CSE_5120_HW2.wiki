@@ -434,21 +434,33 @@ By the end of Phase 1, you should have:
 
 - **Fuzzy Set**
 
-A set where elements have degrees of membership
+    A set where elements have degrees of membership
 
 - **Membership Function**
 
-Defines how much something belongs (0-1)
+    Defines how much something belongs (0-1)
 
 - **Linguistic Variables**
 
-Works like **low**, **medium**, **high**
+    Works like **low**, **medium**, **high**
 
 - **Rules (IF-THEN)**
 
-Example: If temperature is hot THEN fan speed is high
+    Example: If temperature is hot THEN fan speed is high
 
 ---
+
+# Step 4: Fuzzy System Architecture 
+
+## Process:
+
+1. Fuzzification
+
+2. Rule Evaluation (Inference Engine)
+
+3. Aggregation
+
+4. Defuzzification
 
 
 # 🧠 Phase 3: Fuzzy Systems Implementation Guide
