@@ -342,47 +342,24 @@ By the end of Phase 1, you should have:
 - A robust neural network implementation  
 - A reproducible and documented analysis pipeline
 
-# 🧠 Phase 2: Evolutionary Algorithms Implementation Guide
+# 🧠 Phase 3: Fuzzy Logic Implementation Guide
 
 <table style="width: 100%;">
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-# 📑 Phase 2: Table of Contents
+# 📑 Phase 3: Table of Contents
 
 1. [Step 1: Introduction to Fuzzy Logic](#Step-1-introduction-to-fuzzy-log)
    - [What Is Fuzzy Logic?](#11-what-is-fuzzy-logic?)   
 2. [Step 2: Why use Fuzzy Logic](#Step-2-why-use-fuzzy-logic)
-   - [Natural Selecti](#21-natural-selection)
-   - [Population](#22-population)
-   - [Chromosome and Genes](#23-chromosome-and-genes)
-   - [Mutation](#24-mutation)
-   - [Crossover](#25-crossover)
-3. [Step 3: Types of Evolutionary Algorithms](#Step-3-types-of-evolutionary-algorithms)
-   - [Genetic Algorithms (GA)](#31-genetic-algorithms-GA)  
-   - [Genetic Programming (GP)](#32-hypothesis-testing-GP)
-   - [Evolution Strategies (ES)](#33-evolution-strategies-ES)
-4. [Step 4: Defining the Problem](#step-4-defining-the-problem)
-   - [Objective Function](#41-objective-function)  
-   - [Representation Choice](#42-representation-choice)
-5. [Step 5: Initialization](#step-5-initialization)
-   - [Random Initialization](#51-random-initialization)
-6. [Step 6: Selection Methods](#step-6-selection-methods)
-   - [Tournament Selection](#61-tournament-selection)  
-   - [Roulette Wheel Selection](#62-roulette-wheel-selection)
-7. [Step 7: Evolution Process](#step-7-evolution-process)
-   - [Full Genetic Algorithm Example](#71-full-genetic-algorithm-example)
-8. [Step 8: Optimization Concepts](#step-8-optimization-concepts)
-   - [Maximization vs Minimization](#81-maximization-vs-minimization)  
-   - [Search Space](#82-search-space)
-   - [Local vs Global Optimum](#83-local-vs-global-optimum)
-9. [Step 9: Parameters](#step-9-Parameters)
-   - [Population Size](#91-population-size)  
-   - [Mutation Rate](#92-mutation-rate)
-   - [Crossover Rate](#93-crossover-rate)
-10. [Step 10: Applications](#step-10-applications)
-   - [Where EAs Are Used](#101-where-eas-are-used)  
-11. [Step 11: Final Summary](#step-11-final-summary)
+3. [Step 3: Core Concepts](#Step-3-core-concept)
+4. [Step 4: Fuzzy System Architecture](#step-4-fuzzy-system-architecture)
+6. [Step 5: Membership Functions](#step-5-membership-functions)    
+6. [Step 6: Rule Based System](#step-6-rule-based-systems)
+7. [Step 7: Defuzzification Methods](#step-7-defuzzification-methods) 
+8. [Step 8: Notebook Application](#step-8-notebook-application)
+9. [Step 9: Applications](#step-9-applications)
 
 ---
 </td>
