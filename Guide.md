@@ -402,7 +402,7 @@ By the end of Phase 1, you should have:
 
 ## What Is Fuzzy Logic?
 
--**Fuzzy logic** is a way of handling uncertainity by allowing values between 0 and 1 instead of just true/false
+- **Fuzzy logic** is a way of handling uncertainity by allowing values between 0 and 1 instead of just true/false
 
 - Unlike **clasical logic**  (0 or 1), fuzzy logic works with **degrees of truth**
 
@@ -427,8 +427,8 @@ By the end of Phase 1, you should have:
 
 👉 **Compare to EA:**
 
--EA = search/optimization
--Fuzzy = reasoning/decision-making
+- EA = search/optimization
+- Fuzzy = reasoning/decision-making
 
 # 🧠 Phase 3: Fuzzy Systems Implementation Guide
 
